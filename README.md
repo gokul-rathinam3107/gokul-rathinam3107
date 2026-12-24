@@ -13,7 +13,7 @@ Senior Software Developer L2 at Sulekha, based in Chennai, India. I build produc
 
 - **Sulekha MCP Connector** — listings and events search over MCP with location/budget filters, presented as bookable cards through the ChatGPT Apps SDK. Node.js, MCP, Azure.
 - **NanbanInfo demos** — AI-assisted product demos for construction, textiles and photography: [demo.nanbaninfo.in](https://demo.nanbaninfo.in/)
-- **NanbanInfo** — started as my POC and research space for AI agents, web and mobile ideas, and grew into a working showcase of demos and services: [business.nanbaninfo.in](https://business.nanbaninfo.in/)
+- **NanbanInfo** — where it all started: first as my blog, [nanbaninfo.in](https://nanbaninfo.in/), writing in Tamil and English. It then became my POC and research space for AI agents, web and mobile ideas, and grew into a working showcase of demos and services: [business.nanbaninfo.in](https://business.nanbaninfo.in/)
 
 I believe in proof over promises: start small, ship a working demo, learn from it, and grow it step by step. You don't need a moon landing to begin — you need something real that people can try.
 
