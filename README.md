@@ -11,6 +11,7 @@ Senior Software Developer L2 at Sulekha, based in Chennai, India. I build produc
 
 ## Selected work
 
+- **MCP Conversational Search Demo** — a clean-room MCP server in TypeScript for conversational search over fictional sample data, with typed tools, structured output and tests: [github.com/gokul-rathinam3107/mcp-conversational-search-demo](https://github.com/gokul-rathinam3107/mcp-conversational-search-demo)
 - **Sulekha MCP Connector** — listings and events search over MCP with location/budget filters, presented as bookable cards through the ChatGPT Apps SDK. Node.js, MCP, Azure.
 - **NanbanInfo demos** — AI-assisted product demos for construction, textiles and photography: [demo.nanbaninfo.in](https://demo.nanbaninfo.in/)
 - **NanbanInfo** — where it all started: first as my blog, [nanbaninfo.in](https://nanbaninfo.in/), writing in Tamil and English. It then became my POC and research space for AI agents, web and mobile ideas, and grew into a working showcase of demos and services: [business.nanbaninfo.in](https://business.nanbaninfo.in/)
